@@ -2,6 +2,7 @@
 
 🎓 B.Tech CSE (Data Science) Student
 📊 Aspiring Data Analyst | Power BI | SQL | Python
+
 📍 Kolkata, India
 
 🚀 About Me
